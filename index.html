@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Frontend Mentor | Tip calculator app</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+  <main class="wrapper">
+    
+    <section class="bill-card">
+      <div class="input-section">
+        <div class="bill">
+          <p>Bill</p>
+          <input type="number" name="Bill" id="bill" placeholder="0" value="" min="0" required>
+          <i class="fa-solid fa-dollar-sign"></i>
+        </div>
+        <div class="tip-selection">
+          <p>Select Tip %</p>
+          <div class="tip-buttons">
+          <button class="percentage 5%" value="5">5%</button>
+          <button class="percentage 10%" value="10">10%</button>
+          <button class="percentage 15%" id="per-15" value="15">15%</button>
+          <button class="percentage 25%" value="25">25%</button>
+          <button class="percentage 50%" value="50">50%</button>
+          <input 
+            type="number" 
+            class="tip-custom"
+            min="0"
+            max="100" 
+            id="custom" 
+            placeholder="Custom"
+          />
+          </div>
+        </div>
+        <div class="num-people">
+          <p>Number of People <span class="error-message"> Can't be zero!</span></p>
+          <input type="number" name="People" id="people" placeholder="0" min="0" required>
+        </div>
+
+      </div> 
+      <div class="tip-calculator">
+        <div class="tip-screen">
+          <div class="tip-amount">
+            <div class="amount">
+              <p>Tip Amount </p>
+              <span>/ person</span>
+            </div>
+            <h2 class="tip-display">$0.00</h2>
+          </div>
+          <div class="tip-total">
+            <div class="total">
+              <p>Total </p>
+              <span>/ person</span>
+            </div>
+            <h2 class="total-display">$0.00</h2>
+          </div>
+        </div>
+        <button class="reset active">
+          RESET
+        </button>
+      </div>
+    </section>
+  </main>
+  <!-- <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </div> -->
+</body>
+<script src="./script.js"></script>
+</html>
